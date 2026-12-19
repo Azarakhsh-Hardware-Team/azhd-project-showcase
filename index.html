@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hardware team portfolio — software, embedded systems, access control and computer vision.">
+  <meta name="theme-color" content="#070b16">
+  <title>HARDWARE | Engineering Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try {
+      document.documentElement.dataset.theme = localStorage.getItem("hardware-theme") || "dark";
+    } catch (e) {
+      document.documentElement.dataset.theme = "dark";
+    }
+  </script>
+</head>
+<body>
+  <canvas id="network" aria-hidden="true"></canvas>
+  <div class="background-glow glow-one" aria-hidden="true"></div>
+  <div class="background-glow glow-two" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Hardware home">H<span>/</span>W<span class="brand-dot">.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about" data-fa="درباره ما" data-en="About">About</a>
+        <a href="#capabilities" data-fa="توانمندی‌ها" data-en="Capabilities">Capabilities</a>
+        <a href="#projects" data-fa="پروژه‌ها" data-en="Projects">Projects</a>
+        <a href="#architecture" data-fa="معماری" data-en="Architecture">Architecture</a>
+      </div>
+      <div class="nav-actions">
+        <button class="control-btn" id="langBtn" type="button" aria-label="Switch language">فا</button>
+        <button class="control-btn theme-btn" id="themeBtn" type="button" aria-label="Toggle color theme"><span id="themeIcon">☼</span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="pulse"></span><span data-fa="مهندسی نرم‌افزار و سامانه‌های هوشمند" data-en="SOFTWARE & INTELLIGENT SYSTEMS">SOFTWARE & INTELLIGENT SYSTEMS</span></div>
+        <h1 data-fa="از ایده تا<br><span>سامانه‌های واقعی</span>" data-en="From ideas to<br><span>real-world systems</span>">From ideas to<br><span>real-world systems</span></h1>
+        <h2 data-fa="توسعه نرم‌افزار، سخت‌افزار و راهکارهای هوشمند." data-en="Engineering software, hardware and intelligent solutions.">Engineering software, hardware and intelligent solutions.</h2>
+        <p class="hero-description" data-fa="ما روی طراحی و توسعه سامانه‌هایی کار می‌کنیم که دنیای نرم‌افزار را به تجهیزات و نیازهای واقعی متصل می‌کنند؛ از مدیریت اتاق سرور و کنترل دسترسی تا بینایی ماشین و سامانه‌های نهفته." data-en="We build systems that connect software with real-world equipment and operational needs — from server room management and access control to computer vision and embedded systems.">We build systems that connect software with real-world equipment and operational needs — from server room management and access control to computer vision and embedded systems.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects" data-fa="کاوش پروژه‌ها <span>↗</span>" data-en="Explore projects <span>↗</span>">Explore projects <span>↗</span></a>
+          <a class="button secondary" href="#about" data-fa="آشنایی با تیم" data-en="Meet our work">Meet our work</a>
+        </div>
+        <div class="hero-meta">
+          <span><i></i><span data-fa="۷ مخزن در سازمان GitHub" data-en="7 repositories in our GitHub organization">7 repositories in our GitHub organization</span></span>
+          <span data-fa="پنج حوزه محصول و زیرساخت" data-en="Five product and infrastructure areas">Five product and infrastructure areas</span>
+        </div>
+      </div>
+      <div class="hero-art reveal" aria-hidden="true">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="core"><span>H/W</span><small>ENGINEERING</small></div>
+        <div class="orbit-node node-a">IoT</div>
+        <div class="orbit-node node-b">AI</div>
+        <div class="orbit-node node-c">WEB</div>
+        <div class="orbit-node node-d">C / MCU</div>
+        <div class="art-caption">BUILD · CONNECT · CONTROL</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span><span data-fa="برای کاوش اسکرول کنید" data-en="Scroll to explore">Scroll to explore</span></a>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading reveal">
+        <div class="section-index">01 / <span data-fa="معرفی" data-en="OVERVIEW">OVERVIEW</span></div>
+        <h2 data-fa="مهندسی در نقطه تلاقی<br><em>نرم‌افزار و سخت‌افزار</em>" data-en="Engineering at the intersection of<br><em>software and hardware</em>">Engineering at the intersection of<br><em>software and hardware</em></h2>
+      </div>
+      <div class="about-layout">
+        <p class="lead reveal" data-fa="مجموعه سخت‌افزار بر توسعه راهکارهای یکپارچه تمرکز دارد؛ راهکارهایی که نرم‌افزار، تجهیزات، داده و فرایندهای عملیاتی را در کنار هم قرار می‌دهند." data-en="The Hardware team focuses on integrated solutions — bringing software, devices, data and operational workflows together.">The Hardware team focuses on integrated solutions — bringing software, devices, data and operational workflows together.</p>
+        <div class="about-note glass reveal">
+          <span class="note-mark">↗</span>
+          <p data-fa="پروژه‌های ما طیفی از سامانه‌های سازمانی و نرم‌افزارهای مدیریتی تا کنترلرهای مبتنی بر میکروکنترلر و کاربردهای بینایی ماشین را پوشش می‌دهند." data-en="Our work spans enterprise systems and management software, microcontroller-based controllers, and computer-vision applications.">Our work spans enterprise systems and management software, microcontroller-based controllers, and computer-vision applications.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="capabilities">
+      <div class="section-heading reveal">
+        <div class="section-index">02 / <span data-fa="توانمندی‌ها" data-en="CAPABILITIES">CAPABILITIES</span></div>
+        <h2 data-fa="چه چیزهایی می‌سازیم؟" data-en="What we build">What we build</h2>
+        <p data-fa="حوزه‌های فنی که در پروژه‌های ثبت‌شده سازمان دیده می‌شوند." data-en="Technical areas represented across the organization's repositories.">Technical areas represented across the organization's repositories.</p>
+      </div>
+      <div class="capability-grid">
+        <article class="capability-card reveal"><span class="cap-icon">⌘</span><span class="cap-no">01</span><h3 data-fa="سامانه‌های تحت وب و موبایل" data-en="Web & mobile systems">Web & mobile systems</h3><p data-fa="توسعه رابط‌ها و نرم‌افزارهای مدیریتی برای دسترسی به اطلاعات و کنترل فرایندها." data-en="Building management interfaces and applications for information access and operational control.">Building management interfaces and applications for information access and operational control.</p><div class="mini-tags"><span>JavaScript</span><span>Kotlin</span></div></article>
+        <article class="capability-card reveal"><span class="cap-icon">⌁</span><span class="cap-no">02</span><h3 data-fa="سیستم‌های نهفته و IoT" data-en="Embedded systems & IoT">Embedded systems & IoT</h3><p data-fa="اتصال میکروکنترلرها و تجهیزات فیزیکی به راهکارهای کنترلی و ارتباطی." data-en="Connecting microcontrollers and physical devices to control and communication solutions.">Connecting microcontrollers and physical devices to control and communication solutions.</p><div class="mini-tags"><span>ESP32-C3</span><span>C</span><span>RFID</span></div></article>
+        <article class="capability-card reveal"><span class="cap-icon">◉</span><span class="cap-no">03</span><h3 data-fa="بینایی ماشین و هوش مصنوعی" data-en="Computer vision & AI">Computer vision & AI</h3><p data-fa="پردازش تصویر و شناسایی پلاک خودرو با استفاده از بینایی ماشین و هوش مصنوعی." data-en="Image processing and vehicle license plate recognition using computer vision and AI.">Image processing and vehicle license plate recognition using computer vision and AI.</p><div class="mini-tags"><span>Python</span><span>Computer Vision</span></div></article>
+        <article class="capability-card reveal"><span class="cap-icon">▦</span><span class="cap-no">04</span><h3 data-fa="کنترل دسترسی و مدیریت تردد" data-en="Access & attendance management">Access & attendance management</h3><p data-fa="راهکارهای مدیریت دسترسی، حضور و غیاب و احراز هویت با تجهیزات بیومتریک و RFID." data-en="Access control, attendance management and authentication using biometric and RFID devices.">Access control, attendance management and authentication using biometric and RFID devices.</p><div class="mini-tags"><span>Python</span><span>Fingerprint</span><span>RFID</span></div></article>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading reveal">
+        <div class="section-index">03 / <span data-fa="نمونه‌کارها" data-en="SELECTED WORK">SELECTED WORK</span></div>
+        <h2 data-fa="پروژه‌هایی با کاربرد واقعی." data-en="Projects built for real use.">Projects built for real use.</h2>
+        <p data-fa="هفت مخزن سازمان در قالب پنج سامانه و زیرساخت معرفی شده‌اند." data-en="The organization's seven repositories are presented as five systems and infrastructure projects.">The organization's seven repositories are presented as five systems and infrastructure projects.</p>
+      </div>
+
+      <div class="project-list">
+        <article class="project-card featured reveal">
+          <div class="project-visual server-visual"><div class="server-stack"><i></i><i></i><i></i><i></i></div><span class="visual-label">SYSTEM 01</span><b>SERVER<br>ROOM</b><div class="visual-grid"></div></div>
+          <div class="project-content">
+            <div class="project-topline"><span class="project-type" data-fa="سامانه یکپارچه" data-en="INTEGRATED SYSTEM">INTEGRATED SYSTEM</span><span class="repo-count">03 REPOSITORIES</span></div>
+            <h3 data-fa="سامانه مدیریت اتاق سرور" data-en="Server Room Management System">Server Room Management System</h3>
+            <p data-fa="مجموعه‌ای از اجزای نرم‌افزاری و سخت‌افزاری برای مدیریت اتاق سرور؛ شامل نسخه وب، اپلیکیشن موبایل و کد سخت‌افزاری مبتنی بر C." data-en="A combination of software and hardware components for server room management, including a web application, a mobile app and hardware code written in C.">A combination of software and hardware components for server room management, including a web application, a mobile app and hardware code written in C.</p>
+            <div class="repo-pills"><span>azhd-server-room-webSite <b>JavaScript</b></span><span>azhd-ServerRoom-mobile <b>Kotlin</b></span><span>azhd-server-room-hardware <b>C</b></span></div>
+            <div class="project-footer"><span class="private-label"><i></i><span data-fa="مخازن خصوصی" data-en="Private repositories">Private repositories</span></span><span class="project-category" data-fa="وب · موبایل · سخت‌افزار" data-en="Web · Mobile · Hardware">Web · Mobile · Hardware</span></div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual access-visual"><div class="fingerprint">◎</div><span class="visual-label">SYSTEM 02</span><b>ACCESS<br>CONTROL</b></div>
+          <div class="project-content">
+            <div class="project-topline"><span class="project-type" data-fa="مدیریت و امنیت" data-en="MANAGEMENT & SECURITY">MANAGEMENT & SECURITY</span><span class="repo-count">PYTHON</span></div>
+            <h3>ZK Pro</h3>
+            <p data-fa="سامانه پیشرفته کنترل دسترسی و مدیریت حضور و غیاب با قابلیت‌های توسعه‌یافته، پایش هوشمند و مدیریت نیروی کار." data-en="An advanced access control and attendance management system with enhanced features, intelligent monitoring and workforce management capabilities.">An advanced access control and attendance management system with enhanced features, intelligent monitoring and workforce management capabilities.</p>
+            <div class="repo-pills"><span>azhd-zk-pro <b>Python</b></span></div>
+            <div class="project-footer"><span class="private-label"><i></i><span data-fa="مخزن خصوصی" data-en="Private repository">Private repository</span></span><span class="project-category">Access Control</span></div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual pars-visual"><div class="scan-frame"><i></i><i></i><i></i><i></i><span>IR · 00 · 000</span></div><span class="visual-label">SYSTEM 03</span><b>PLATE<br>RECOGNITION</b></div>
+          <div class="project-content">
+            <div class="project-topline"><span class="project-type" data-fa="بینایی ماشین" data-en="COMPUTER VISION">COMPUTER VISION</span><span class="repo-count">PYTHON</span></div>
+            <h3 data-fa="سامانه تشخیص پلاک PARS" data-en="PARS — License Plate Recognition">PARS — License Plate Recognition</h3>
+            <p data-fa="سامانه تشخیص و شناسایی پلاک خودرو با استفاده از بینایی ماشین و هوش مصنوعی." data-en="A vehicle license plate detection and recognition system using computer vision and AI.">A vehicle license plate detection and recognition system using computer vision and AI.</p>
+            <div class="repo-pills"><span>azhd-pars <b>Python</b></span></div>
+            <div class="project-footer"><span class="private-label"><i></i><span data-fa="مخزن خصوصی" data-en="Private repository">Private repository</span></span><span class="project-category">AI · Vision</span></div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual taftan-visual"><div class="chip-art">ESP32<span>C3</span></div><span class="visual-label">SYSTEM 04</span><b>SMART<br>ACCESS</b></div>
+          <div class="project-content">
+            <div class="project-topline"><span class="project-type" data-fa="سیستم نهفته و IoT" data-en="EMBEDDED & IoT">EMBEDDED & IoT</span><span class="repo-count">ESP32-C3</span></div>
+            <h3>TAFTAN</h3>
+            <p data-fa="سامانه کنترل دسترسی هوشمند مبتنی بر ESP32-C3 با استفاده از اثر انگشت، RFID و احراز هویت از طریق Wi-Fi." data-en="An ESP32-C3 smart access control system using fingerprint sensors, RFID and Wi-Fi authentication.">An ESP32-C3 smart access control system using fingerprint sensors, RFID and Wi-Fi authentication.</p>
+            <div class="repo-pills"><span>azhd-taftan <b>ESP32-C3</b></span><span>AS608 / R307</span><span>RC522</span></div>
+            <div class="project-footer"><span class="private-label"><i></i><span data-fa="مخزن خصوصی" data-en="Private repository">Private repository</span></span><span class="project-category">Embedded · Access</span></div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual package-visual"><div class="package-cube">PKG</div><span class="visual-label">INFRASTRUCTURE 05</span><b>PACKAGE<br>REPOSITORY</b></div>
+          <div class="project-content">
+            <div class="project-topline"><span class="project-type" data-fa="زیرساخت توسعه" data-en="DEVELOPER INFRASTRUCTURE">DEVELOPER INFRASTRUCTURE</span><span class="repo-count">PYTHON</span></div>
+            <h3 data-fa="مخزن متمرکز بسته‌های آذرخش" data-en="Azarakhsh Internal Package Repository">Azarakhsh Internal Package Repository</h3>
+            <p data-fa="مخزن متمرکز کتابخانه‌ها، وابستگی‌ها و بسته‌های نرم‌افزاری مورد استفاده در پروژه‌های آذرخش." data-en="A centralized repository for developer libraries, dependencies and software packages used across Azarakhsh projects.">A centralized repository for developer libraries, dependencies and software packages used across Azarakhsh projects.</p>
+            <div class="repo-pills"><span>azhd-ROA-repo <b>Python</b></span></div>
+            <div class="project-footer"><span class="private-label"><i></i><span data-fa="مخزن خصوصی" data-en="Private repository">Private repository</span></span><span class="project-category">Internal Infrastructure</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="project-disclaimer reveal" data-fa="توجه: مخازن کد این پروژه‌ها خصوصی هستند. این صفحه صرفاً معرفی عمومی پروژه‌هاست و به کد منبع آن‌ها دسترسی عمومی نمی‌دهد." data-en="Note: Source repositories for these projects are private. This page presents the projects publicly but does not provide public access to their source code.">Note: Source repositories for these projects are private. This page presents the projects publicly but does not provide public access to their source code.</p>
+    </section>
+
+    <section class="section container" id="architecture">
+      <div class="section-heading reveal">
+        <div class="section-index">04 / <span data-fa="ساختار توسعه" data-en="DEVELOPMENT STRUCTURE">DEVELOPMENT STRUCTURE</span></div>
+        <h2 data-fa="اجزا، در یک اکوسیستم." data-en="Components. One ecosystem.">Components. One ecosystem.</h2>
+        <p data-fa="ساختار پروژه‌ها نشان می‌دهد که تیم در چند لایه از توسعه محصول فعالیت می‌کند." data-en="The repository structure reflects work across multiple layers of product development.">The repository structure reflects work across multiple layers of product development.</p>
+      </div>
+      <div class="architecture glass reveal">
+        <div class="architecture-label" data-fa="لایه‌های راهکار" data-en="SOLUTION LAYERS">SOLUTION LAYERS</div>
+        <div class="architecture-row"><span class="layer-number">01</span><div><strong data-fa="رابط و تجربه کاربری" data-en="User interface & experience">User interface & experience</strong><small>Web · Mobile</small></div><span class="layer-tag">JS / Kotlin</span></div>
+        <div class="architecture-row"><span class="layer-number">02</span><div><strong data-fa="منطق نرم‌افزار و پردازش" data-en="Application logic & processing">Application logic & processing</strong><small>Backend · Computer Vision</small></div><span class="layer-tag">Python</span></div>
+        <div class="architecture-row"><span class="layer-number">03</span><div><strong data-fa="تجهیزات و ارتباط با دنیای فیزیکی" data-en="Devices & physical-world interfaces">Devices & physical-world interfaces</strong><small>Embedded · Sensors · RFID</small></div><span class="layer-tag">C / ESP32</span></div>
+        <div class="architecture-row"><span class="layer-number">04</span><div><strong data-fa="زیرساخت و وابستگی‌های توسعه" data-en="Development infrastructure & dependencies">Development infrastructure & dependencies</strong><small>Internal packages · Shared libraries</small></div><span class="layer-tag">Python</span></div>
+      </div>
+    </section>
+
+    <section class="closing container reveal">
+      <div class="closing-line"></div>
+      <p data-fa="فناوری زمانی ارزشمند است که یک مسئله واقعی را حل کند." data-en="Technology matters when it solves a real problem.">Technology matters when it solves a real problem.</p>
+      <span>HARDWARE TEAM <b>·</b> ENGINEERING PORTFOLIO</span>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner"><a class="brand" href="#home">H<span>/</span>W<span class="brand-dot">.</span></a><p data-fa="ویترین پروژه‌ها و توانمندی‌های فنی مجموعه سخت‌افزار" data-en="A showcase of the Hardware team's projects and technical capabilities">A showcase of the Hardware team's projects and technical capabilities</p><span>© <span id="year"></span> HARDWARE</span></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
